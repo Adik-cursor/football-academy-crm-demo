@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Football Academy CRM — DEMO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/cabinet.css?v=20260815b" />
+  </head>
+  <body>
+    <div id="app">
+      <p class="boot">Кабинет жүктелуде…</p>
+    </div>
+
+    <!-- Order matters: types → i18n → api → auth/data/config → ui → pages → app -->
+    <script src="./src/types.js"></script>
+    <script src="./src/i18n.js?v=20260815b"></script>
+    <script src="./src/config/api.js"></script>
+    <script src="./src/auth/permissions.js"></script>
+    <script src="./src/auth/demoAuth.js"></script>
+    <script src="./src/data/orgMap.js"></script>
+    <script src="./src/api/http.js"></script>
+    <script src="./src/data/liveStore.js"></script>
+    <script src="./src/api/childrenApi.js"></script>
+    <script src="./src/api/parentsApi.js"></script>
+    <script src="./src/api/groupsApi.js"></script>
+    <script src="./src/api/employeesApi.js"></script>
+    <script src="./src/api/applicationsApi.js"></script>
+    <script src="./src/api/sessionsApi.js"></script>
+    <script src="./src/api/schedulesApi.js"></script>
+    <script src="./src/api/attendanceApi.js"></script>
+    <script src="./src/api/subscriptionsApi.js"></script>
+    <script src="./src/api/paymentsApi.js"></script>
+    <script src="./src/api/expensesApi.js"></script>
+    <script src="./src/api/progressApi.js"></script>
+    <script src="./src/api/analyticsApi.js"></script>
+    <script src="./src/api/notificationsApi.js"></script>
+    <script src="./src/api/tasksApi.js"></script>
+    <script src="./src/api/attentionApi.js"></script>
+    <script src="./src/api/meApi.js"></script>
+    <script src="./src/api/auditApi.js"></script>
+    <script src="./src/api/onboardingApi.js"></script>
+    <script src="./src/api/organizationsApi.js"></script>
+    <script src="./src/api/platformApi.js"></script>
+    <script src="./src/auth/authService.js"></script>
+    <script src="./src/data/mockData.js"></script>
+    <script src="./src/data/applications.js"></script>
+    <script src="./src/data/users.js"></script>
+    <script src="./src/data/children.js"></script>
+    <script src="./src/data/livePeople.js"></script>
+    <script src="./src/data/deepLinks.js"></script>
+    <script src="./src/data/payments.js"></script>
+    <script src="./src/data/attendance.js"></script>
+    <script src="./src/data/clientPipeline.js"></script>
+    <script src="./src/data/academies.js"></script>
+    <script src="./src/data/schedule.js"></script>
+    <script src="./src/data/dashboardAnalytics.js"></script>
+    <script src="./src/config/navigation.js"></script>
+    <script src="./src/components/ui.js?v=20260815b"></script>
+    <script src="./src/components/modals.js"></script>
+    <script src="./src/pages/tasksAttention.js"></script>
+    <script src="./src/pages/settingsPages.js"></script>
+    <script src="./src/pages/platformPages.js"></script>
+    <script src="./src/pages/rolePages.js"></script>
+    <script src="./src/app.js?v=20260815b"></script>
+    <script>
+      FootballAcademy.createApp(document.getElementById('app'));
+    </script>
+  </body>
+</html>
